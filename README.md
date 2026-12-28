@@ -11,7 +11,7 @@ Standalone verification repository for analyzing boundedness, local Jacobian spe
 
 ## Repository Layout
 
-* `verify_all.py` — automated checks for equilibrium points $E_1$ and $E_2$, local Jacobian eigenvalues $\mu_{1,2,3}$ and trace $\operatorname{tr}\mathbf{J} = a + x - c$, $\tanh$ boundedness ($\Vert{}\boldsymbol{\delta}\Vert{}_\infty < 1$, $\Vert{}\boldsymbol{\delta}\Vert{}_2 < \sqrt{3}$), and RK4 step-refinement convergence at $\Delta\tau = 0.04$.
+* `verify_all.py` — automated checks for equilibrium points $E_1$ and $E_2$, local Jacobian eigenvalues $\mu_{1,2,3}$ and trace $\mathrm{tr}\mathbf{J} = a + x - c$, $\tanh$ boundedness ($\Vert{}\boldsymbol{\delta}\Vert{}_\infty < 1$, $\Vert{}\boldsymbol{\delta}\Vert{}_2 < \sqrt{3}$), and RK4 step-refinement convergence at $\Delta\tau = 0.04$.
 * `compare_rossler_lorenz_rk4.py` — comparative RK4 benchmark between the Rössler attractor and the Lorenz system ($\sigma = 10$, $\rho = 28$, $\beta = 8/3$) at $\Delta\tau = 0.04$, generating `figures/rossler_vs_lorenz_rk4.png`.
 * `generate_stability_breakdown.py` — generates paired $(x, y)$ and $(x, z)$ phase-space breakdown plots (with threshold $x \approx c$ and an $(x, y)$ inset zoom) for excessive perturbation scale $\varepsilon$, unidirectional bias shift, and high-frequency modulation at $\Delta\tau = 0.04$, saving `figures/rossler_stability_breakdown_xy_xz.png`.
 * `paper/` — LaTeX manuscript and modular subsections.
