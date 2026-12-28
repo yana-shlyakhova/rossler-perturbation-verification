@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software or verify the analytical bounds, please cite it as below."
+title: "Qualitative Stability, Local Boundedness, and RK4 Numerical Reliability of a Perturbed Rössler Attractor System"
+type: software
+authors:
+  - family-names: "Shlyakhova"
+    given-names: "Yana"
+    orcid: "https://orcid.org/0009-0004-7915-5853"
+    affiliation: "Independent Researcher, Dnipro, Ukraine"
+    email: "spectral.phase@proton.me"
+repository-code: "https://github.com/yana-shlyakhova/rossler-perturbation-verification"
+url: "https://doi.org/10.5281/zenodo.25254261"
+doi: "10.5281/zenodo.25254261"
+date-released: "2026-12-15"
+license: "Apache-2.0"
