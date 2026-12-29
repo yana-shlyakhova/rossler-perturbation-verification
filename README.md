@@ -1,6 +1,8 @@
-# Rössler Attractor Perturbation & RK4 Verification
+﻿# Rössler Attractor Perturbation & RK4 Verification
 
 Standalone verification repository for analyzing boundedness, local Jacobian spectra, qualitative phase-portrait stability, and explicit fourth-order Runge--Kutta (RK4) numerical reliability of the Rössler attractor under bounded perturbations.
+
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25747309-blue.svg)](https://doi.org/10.5281/zenodo.25747309)
 
 ## Baseline Parameters & Integration Settings
 
